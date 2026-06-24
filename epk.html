@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GEPLRD8WF8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    // Consent Mode v2 — default to denied until the visitor chooses
+    gtag('consent', 'default', {
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'analytics_storage': 'denied',
+      'wait_for_update': 500
+    });
+    gtag('js', new Date());
+    gtag('config', 'G-GEPLRD8WF8');
+  </script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jabari Johnson — Electronic Press Kit</title>
+<meta name="description" content="Official EPK for Jabari Johnson: bio, career highlights, social reach, discography, and booking. Grammy-winning guitarist and Stellar Award–winning artist." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#0a0a0a; --plum:#1E181E; --ink:#f5f5f5; --muted:#9b939c;
+  --accent:#e5231b; --accent-2:#ff4b2b; --crimson:#9c0427;
+  --line:rgba(255,255,255,.14);
+  --font-hero:'Anton',sans-serif; --font-display:'Oswald',sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.8;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+
+.eyebrow{font-family:var(--font-display);font-weight:600;letter-spacing:.32em;text-transform:uppercase;font-size:.74rem;color:var(--accent);display:inline-flex;align-items:center;gap:14px;margin-bottom:30px}
+.eyebrow::before{content:"";width:38px;height:2px;background:var(--accent)}
+/* solid fill — no stroke */
+.outline{color:var(--ink)}
+.kicker-url{font-family:var(--font-display);text-transform:uppercase;letter-spacing:.24em;font-size:.66rem;color:var(--muted);display:block;margin-bottom:18px}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:14px 30px;background:rgba(10,10,10,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{font-family:var(--font-display);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:1.05rem}
+.brand span{color:var(--accent)}
+.nav-actions{display:flex;gap:22px;align-items:center}
+.nav-actions a{font-family:var(--font-display);font-weight:500;text-transform:uppercase;letter-spacing:.12em;font-size:.74rem;color:var(--muted)}
+.nav-actions a:hover{color:var(--ink)}
+.nav-actions a.cta{color:#fff;background:var(--accent);padding:9px 16px;border-radius:2px}
+.nav-actions a.cta:hover{background:var(--accent-2)}
+
+/* full-bleed bands */
+.band{position:relative;overflow:hidden;padding:clamp(100px,14vh,168px) 0;border-top:1px solid var(--line)}
+.band-bg{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center 28%;opacity:.36;animation:slowzoom 34s ease-in-out infinite alternate}
+@keyframes slowzoom{from{transform:scale(1.02)}to{transform:scale(1.12)}}
+.band-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(10,10,10,.64) 0%, rgba(10,10,10,.76) 55%, rgba(10,10,10,.88) 100%)}
+.band .inner{position:relative;z-index:2;max-width:820px;margin:0 auto;padding:0 30px}
+.band.wide .inner{max-width:1100px}
+
+.section-title{font-family:var(--font-hero);text-transform:uppercase;line-height:1.02;font-size:clamp(2.8rem,9vw,6rem);margin-bottom:.5em}
+.copy p{font-size:1.07rem;line-height:1.9;color:#d8d3d9;margin-bottom:1.5em;max-width:64ch}
+.copy p:last-child{margin-bottom:0}
+.copy p b{color:#fff}
+
+/* 1 · COVER */
+.cover{min-height:100vh;display:flex;align-items:center}
+.cover .band-bg{opacity:.62;animation:none;transform:scale(1.6);will-change:transform}
+.cover .band-bg::after{background:linear-gradient(95deg, rgba(10,10,10,.92) 28%, rgba(10,10,10,.4) 78%, rgba(10,10,10,.66) 100%),radial-gradient(120% 90% at 82% -5%, rgba(229,35,27,.30), transparent 55%)}
+.cover .label{position:absolute;top:30px;right:30px;z-index:3;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.32em;font-size:.72rem;color:var(--ink)}
+/* translucent name so the photo reads through the letters but stays legible */
+.cover h1{font-family:var(--font-hero);text-transform:uppercase;line-height:.98;font-size:clamp(3.8rem,13vw,10rem);color:rgba(245,245,245,.42);text-shadow:0 2px 24px rgba(0,0,0,.45)}
+.cover h1 .outline{color:rgba(245,245,245,.42)}
+.cover .sub{font-family:var(--font-display);font-weight:500;text-transform:uppercase;letter-spacing:.28em;font-size:clamp(.78rem,1.9vw,1.05rem);color:#e0dbe1;margin-top:34px;line-height:2.1}
+.cover .sub b{color:var(--accent)}
+
+/* 2 · DISCIPLINES */
+.stack{font-family:var(--font-hero);text-transform:uppercase;line-height:1.1;font-size:clamp(2.8rem,11vw,7rem);display:flex;flex-direction:column;gap:.18em}
+.stack span:nth-child(even){color:var(--accent)}
+
+/* names */
+.names{margin-top:34px;display:flex;flex-wrap:wrap;gap:11px}
+.names span{font-family:var(--font-display);text-transform:uppercase;letter-spacing:.07em;font-size:.72rem;color:#e0dbe1;border:1px solid var(--line);padding:9px 15px;border-radius:2px;transition:.2s}
+.names span:hover{border-color:var(--accent);color:#fff}
+
+/* timeline */
+.timeline{margin-top:50px;display:grid;gap:0}
+.ms{display:grid;grid-template-columns:140px 1fr;gap:34px;padding:32px 0;border-bottom:1px solid var(--line)}
+.ms:first-child{border-top:1px solid var(--line)}
+.ms .yr{font-family:var(--font-hero);font-size:1.7rem;color:var(--accent);line-height:1}
+.ms h3{font-family:var(--font-display);font-weight:600;text-transform:uppercase;letter-spacing:.03em;font-size:1.2rem}
+.ms p{color:#c4bfc6;font-size:.98rem;line-height:1.8;margin-top:10px;max-width:60ch}
+.lead-note{color:#d8d3d9;font-size:1.07rem;line-height:1.9;margin-top:8px;max-width:64ch}
+
+/* 7 · SOCIAL */
+.handle{font-family:var(--font-display);font-weight:500;letter-spacing:.12em;color:#e0dbe1;margin-top:14px;font-size:1.15rem}
+.platforms{margin-top:58px;display:grid;gap:40px}
+.pf{border-top:1px solid var(--line);padding-top:28px}
+.pf .pname{font-family:var(--font-display);text-transform:uppercase;letter-spacing:.2em;font-size:.76rem;color:var(--accent);margin-bottom:18px}
+.stat-row{display:flex;flex-wrap:wrap;gap:54px}
+.stat .n{font-family:var(--font-hero);font-size:clamp(2.2rem,5.5vw,3.6rem);line-height:.9}
+.stat .l{font-family:var(--font-display);text-transform:uppercase;letter-spacing:.14em;font-size:.66rem;color:var(--muted);margin-top:12px}
+
+/* 8 · MUSIC */
+.music-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:54px}
+.disc{position:relative;aspect-ratio:1/1;border:1px solid var(--line);border-radius:6px;overflow:hidden;display:block;transition:transform .2s, border-color .2s, box-shadow .2s}
+.disc img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.disc:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.disc:hover img{transform:scale(1.05)}
+.disc .cap{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(transparent, rgba(0,0,0,.9))}
+.disc .cap .m{font-family:var(--font-display);text-transform:uppercase;letter-spacing:.1em;font-size:.62rem;color:#fff}
+.disc .cap .m b{color:var(--accent);font-weight:600}
+.streaming{display:flex;gap:13px;flex-wrap:wrap;margin-top:42px}
+.streaming a{font-family:var(--font-display);font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:.74rem;border:1.5px solid var(--line);padding:12px 19px;border-radius:2px;transition:.2s}
+.streaming a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* contact */
+.crow{display:flex;justify-content:space-between;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.crow .k{font-family:var(--font-display);text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;color:var(--muted)}
+.crow .v{font-family:var(--font-display);font-weight:600;text-align:right}
+.crow .v a:hover{color:var(--accent)}
+.btn{font-family:var(--font-display);font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:.82rem;padding:15px 28px;border-radius:2px;display:inline-flex;gap:9px;transition:.2s;background:var(--accent);color:#fff;margin-top:30px}
+.btn:hover{background:var(--accent-2);transform:translateY(-2px)}
+
+footer{background:#050505;padding:56px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem;text-align:center;line-height:1.9}
+footer .fb{font-family:var(--font-hero);font-size:2.1rem;color:var(--ink);text-transform:uppercase;line-height:.9;margin-bottom:16px}
+footer .fb span{color:var(--accent)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease, transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:760px){
+  .music-grid{grid-template-columns:1fr 1fr}
+  .ms{grid-template-columns:84px 1fr;gap:18px}
+  .stat-row{gap:32px}
+}
+@media(max-width:520px){.music-grid{grid-template-columns:1fr}}
+</style>
+  <link rel="canonical" href="https://jabarijohnson.com/epk.html" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Jabari Johnson" />
+  <meta property="og:title" content="Jabari Johnson — Electronic Press Kit" />
+  <meta property="og:description" content="Official EPK for Jabari Johnson: bio, career highlights, social reach, discography, and booking. Grammy-winning guitarist and Stellar Award–winning artist." />
+  <meta property="og:url" content="https://jabarijohnson.com/epk.html" />
+  <meta property="og:image" content="https://jabarijohnson.com/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jabari Johnson — Electronic Press Kit" />
+  <meta name="twitter:description" content="Official EPK for Jabari Johnson: bio, career highlights, social reach, discography, and booking. Grammy-winning guitarist and Stellar Award–winning artist." />
+  <meta name="twitter:image" content="https://jabarijohnson.com/og-image.jpg" />
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="index.html">JABARI<span>.</span>JOHNSON</a>
+  <div class="nav-actions">
+    <a href="index.html">← Site</a>
+    <a href="brand-kit.html">Brand Kit</a>
+    <a class="cta" href="booking.html">Book Jabari</a>
+  </div>
+</header>
+
+<!-- 1 · COVER -->
+<section class="band cover">
+  <div class="band-bg" style="background-image:url('hero.jpeg');background-position:center 30%"></div>
+  <div class="label">Electronic Press Kit</div>
+  <div class="inner">
+    <h1>Jabari<br><span class="outline">Johnson</span></h1>
+    <p class="sub">Singer <b>·</b> Songwriter <b>·</b> Producer <b>·</b> Guitarist <b>·</b> Artist</p>
+  </div>
+</section>
+
+<!-- 2 · DISCIPLINES -->
+<section class="band">
+  <div class="band-bg" style="background-image:url('bg-titles.jpg');background-position:center 20%"></div>
+  <div class="inner reveal">
+    <span class="eyebrow">The Disciplines</span>
+    <div class="stack">
+      <span>Singer</span>
+      <span>Songwriter</span>
+      <span>Producer</span>
+      <span>Guitarist</span>
+      <span>Artist</span>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · WHO IS -->
+<section class="band">
+  <div class="band-bg" style="background-image:url('bg-whois.jpg');background-position:center 24%"></div>
+  <div class="inner reveal">
+    <span class="eyebrow">Who Is</span>
+    <h2 class="section-title">Jabari<br><span class="outline">Johnson?</span></h2>
+    <div class="copy">
+      <p>Jabari Johnson is a distinguished gospel artist whose artistry transcends traditional boundaries — blending the richness of contemporary worship with the deep, resonant tones of classic gospel. His commanding presence on stage, coupled with his extraordinary vocal prowess, has positioned him as a formidable force within the gospel music industry.</p>
+      <p>Johnson's discography is a testament to his exceptional talent and versatility, featuring critically acclaimed albums and singles such as "You Are Good" and "Have Your Way." These works showcase his ability to craft deeply moving, spiritually uplifting music — and his innate skill in connecting with audiences on a profound level.</p>
+      <p>Beyond his solo career, he has lent his voice and musicianship to collaborations with some of the most respected names in the industry. His performances aren't merely musical experiences; they're powerful, transformative encounters that leave an indelible impact on everyone in the room.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · GUITARIST -->
+<section class="band wide">
+  <div class="band-bg" style="background-image:url('bg-guitarist.jpg');background-position:center 28%"></div>
+  <div class="inner reveal">
+    <span class="eyebrow">The Musician</span>
+    <h2 class="section-title">Guitarist</h2>
+    <div class="copy">
+      <p>It's rare to encounter an artist who consistently radiates a profound devotion to Christ in every interaction — but Jabari Johnson stands out as exactly that.</p>
+      <p>Originating from Houston, Texas, this gifted singer, songwriter, and musician embarked on his musical journey at the age of three. With his brother, Nicholas Johnson, he formed the quartet group "The Johnson Brothers" at just eight years old — sharing the stage with acclaimed quartet acts such as Lee Williams, The Canton Spirituals, Keith "Wonderboy" Johnson, and Tim Rogers.</p>
+      <p>While serving as the lead guitarist at The Potter's House under Bishop T.D. Jakes in Dallas, TX, Jabari's musicianship afforded him the opportunity to perform alongside renowned artists across gospel and beyond. After his time at The Potter's House, he became one of the Worship Leaders at New Life Covenant Southeast, led by Pastor John F. Hannah in Chicago, Illinois.</p>
+    </div>
+    <div class="names">
+      <span>Kirk Franklin</span><span>Tori Kelly</span><span>Pharrell Williams</span><span>PJ Morton</span>
+      <span>Jonathan McReynolds</span><span>William Murphy</span><span>Todd Dulaney</span><span>Kierra Sheard-Kelly</span>
+      <span>Myron Williams</span><span>Kim Burrell</span><span>John P. Kee</span><span>Tye Tribbett</span>
+      <span>J.J. Hairston</span><span>Tasha Cobbs Leonard</span><span>The Hamiltones</span><span>J. Drew Sheard</span>
+      <span>Maranda Curtis</span><span>Ricky Dillard</span><span>Tweet</span><span>Cuba Gooding Sr.</span>
+      <span>Tobe Nwigwe</span><span>&amp; many more</span>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · MILESTONES -->
+<section class="band wide">
+  <div class="band-bg" style="background-image:url('bg-milestones.jpg');background-position:center 18%"></div>
+  <div class="inner reveal">
+    <span class="eyebrow">On Stage &amp; On Record</span>
+    <h2 class="section-title" style="font-size:clamp(2.4rem,7vw,4.4rem)">The milestones.</h2>
+    <p class="lead-note">Television appearances include captivating performances at the 33rd &amp; 34th Annual Stellar Awards, events with Bishop T.D. Jakes &amp; MegaFest's Faith, Family &amp; Film Festival, Tye Tribbett, The Clark Sisters, Fred Hammond, and the BET Hip-Hop Awards alongside Tobe Nwigwe.</p>
+    <div class="timeline">
+      <div class="ms"><div class="yr">2015</div><div><h3>Debut Single — "You Are Holy"</h3><p>Released in March 2015, generating considerable excitement within the gospel industry and opening doors to numerous opportunities.</p></div></div>
+      <div class="ms"><div class="yr">2016</div><div><h3>"More of You" &amp; "You're Good"</h3><p>Follow-up singles released in March 2016.</p></div></div>
+      <div class="ms"><div class="yr">2018</div><div><h3>"Day of Redemption" — First Project</h3><p>Unveiled May 2018; earned national and international attention, a Stellar Award nomination and win for New Artist of the Year, and second-round Recording Academy consideration.</p></div></div>
+      <div class="ms"><div class="yr">2020</div><div><h3>Songwriter — "Try Jesus"</h3><p>Written by Jabari Johnson for Tobe Nwigwe; he also performed on the BET Hip-Hop Awards with Nwigwe.</p></div></div>
+      <div class="ms"><div class="yr">2022</div><div><h3>Sophomore Album — "One Touch"</h3><p>Released his second album, "One Touch," earning Stellar Award and Dove Award nominations and continuing to gain momentum in the U.S. and abroad.</p></div></div>
+      <div class="ms"><div class="yr">2025</div><div><h3>Latest Single — "Can't Stop"</h3><p>His newest release — a full-hearted live worship moment, now streaming on all platforms.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · ARTIST -->
+<section class="band">
+  <div class="band-bg" style="background-image:url('bg-artist.jpg');background-position:center 28%"></div>
+  <div class="inner reveal">
+    <span class="eyebrow">The Story</span>
+    <h2 class="section-title">Artist</h2>
+    <div class="copy">
+      <p>In 2019, Jabari released <b>"Fixed Fight,"</b> which spent several weeks on the Billboard Gospel Airplay charts and claimed the <b>#1 spot</b>. In 2020, "Try Jesus" — written for Tobe Nwigwe — charted at #4 on the Billboard R&amp;B Digital Song Sales chart.</p>
+      <p>In 2022, he released his sophomore album, <b>"One Touch,"</b> which continues gaining momentum in the United States and abroad. That same year, he received Stellar Award and Dove Award nominations for the album and its title song.</p>
+      <p>Jabari is not only an accomplished guitarist but a willing, ready vessel — humbly attributing all the glory to God. In 2023 he married Jasmine (Ellis) Johnson, and in May 2025 they joyfully welcomed their first child, Jair Xavier Ellis Johnson. As he continues to evolve as an artist, husband, and father, he remains committed to using his gifts to honor God and impact lives through music.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · SOCIAL -->
+<section class="band wide">
+  <div class="band-bg" style="background-image:url('bg-social.jpg');background-position:center 35%"></div>
+  <div class="inner reveal">
+    <span class="eyebrow">Social Media Influencer</span>
+    <h2 class="section-title" style="font-size:clamp(2.6rem,8vw,5.2rem)">The reach.</h2>
+    <p class="handle">@jabarijohnson</p>
+    <div class="platforms">
+      <div class="pf">
+        <div class="pname">Instagram</div>
+        <div class="stat-row">
+          <div class="stat"><div class="n">204K</div><div class="l">Followers</div></div>
+          <div class="stat"><div class="n">2.7M</div><div class="l">Avg. Reach</div></div>
+          <div class="stat"><div class="n">5M</div><div class="l">Impressions</div></div>
+        </div>
+      </div>
+      <div class="pf">
+        <div class="pname">Facebook</div>
+        <div class="stat-row">
+          <div class="stat"><div class="n">130K</div><div class="l">Followers</div></div>
+          <div class="stat"><div class="n">10M</div><div class="l">Impressions</div></div>
+          <div class="stat"><div class="n">4.6M</div><div class="l">Avg. Reach</div></div>
+        </div>
+      </div>
+      <div class="pf">
+        <div class="pname">YouTube &amp; TikTok</div>
+        <div class="stat-row">
+          <div class="stat"><div class="n">42.2K</div><div class="l">YouTube Subscribers</div></div>
+          <div class="stat"><div class="n">63.3K</div><div class="l">TikTok Followers</div></div>
+          <div class="stat"><div class="n">1.2M</div><div class="l">TikTok Likes</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · MUSIC -->
+<section class="band wide">
+  <div class="band-bg" style="background-image:url('bg-music.jpg');background-position:center 38%"></div>
+  <div class="inner reveal">
+    <span class="eyebrow">Discography</span>
+    <h2 class="section-title" style="font-size:clamp(2.8rem,8vw,5.6rem)">Music to<br>check out.</h2>
+    <!-- Cover art via Apple Music CDN (iTunes). Tiles link to his Apple Music page. -->
+    <div class="music-grid">
+      <a class="disc" href="https://music.apple.com/us/album/cant-stop-single/1804264181" target="_blank" rel="noopener">
+        <img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/d6/42/0cd642e2-ec9c-c3d3-65bd-5fb2f48f109d/199231419184.png/600x600bb.jpg" alt="Can't Stop — single artwork">
+        <span class="cap"><span class="m"><b>Latest Single</b> · 2025</span></span>
+      </a>
+      <a class="disc" href="https://music.apple.com/us/album/one-touch/1600866646" target="_blank" rel="noopener">
+        <img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f5/86/fa/f586faf2-ed83-5e0a-ac6a-6767cc3c93eb/015095751720.png/600x600bb.jpg" alt="One Touch — album artwork">
+        <span class="cap"><span class="m"><b>Album</b> · 2022</span></span>
+      </a>
+      <a class="disc" href="https://music.apple.com/us/album/fixed-fight-feat-krystal-broussard-single/1508479450" target="_blank" rel="noopener">
+        <img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/92/7e/1f/927e1f17-ab15-f70f-7b51-4844e2ce7a6c/015095752024.png/600x600bb.jpg" alt="Fixed Fight — single artwork">
+        <span class="cap"><span class="m"><b>#1</b> Billboard Gospel Airplay</span></span>
+      </a>
+      <a class="disc" href="https://music.apple.com/us/album/try-jesus-feat-jabari-johnson-single/1524903268" target="_blank" rel="noopener">
+        <img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/86/a3/12/86a3126f-7ce7-b0fc-1322-44dbca69cea7/195410406396.png/600x600bb.jpg" alt="Try Jesus — single artwork">
+        <span class="cap"><span class="m"><b>Try Jesus</b> · feat. Tobe Nwigwe</span></span>
+      </a>
+      <a class="disc" href="https://music.apple.com/us/album/day-of-redemption/1370526024" target="_blank" rel="noopener">
+        <img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/29/b6/2929b6ac-68c3-a8a6-3e8e-ae501790d4d3/015095739926.jpg/600x600bb.jpg" alt="Day of Redemption — album artwork">
+        <span class="cap"><span class="m"><b>Stellar-Winning</b> · 2018</span></span>
+      </a>
+      <a class="disc" href="https://music.apple.com/us/album/more-of-you-feat-carvena-jones-tela-single/1096177943" target="_blank" rel="noopener">
+        <img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/0b/a0/9d/0ba09d69-0e15-8661-64f9-f40a6e746fb0/859716886916_cover.jpg/600x600bb.jpg" alt="More of You — single artwork">
+        <span class="cap"><span class="m"><b>More of You</b> · Single</span></span>
+      </a>
+      <a class="disc" href="https://music.apple.com/us/album/have-your-way-feat-todd-galberth-single/1287641281" target="_blank" rel="noopener">
+        <img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/cc/61/94/cc61943c-f6ca-8d7c-e75a-137099e9e27c/COVER.jpg/600x600bb.jpg" alt="Have Your Way — single artwork">
+        <span class="cap"><span class="m"><b>Have Your Way</b> · Single</span></span>
+      </a>
+      <a class="disc" href="https://music.apple.com/us/album/youre-good-feat-michael-dixon-single/1096287881" target="_blank" rel="noopener">
+        <img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/7a/af/bc/7aafbccd-4ac2-a5bb-d375-7a74ef60d7ab/mzm.oddnhilc.jpg/600x600bb.jpg" alt="You're Good — single artwork">
+        <span class="cap"><span class="m"><b>You're Good</b> · 2016</span></span>
+      </a>
+      <a class="disc" href="https://music.apple.com/us/album/you-are-holy-single/976241696" target="_blank" rel="noopener">
+        <img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/4a/d4/274ad417-be66-c1d9-4633-d48ece01bc1f/859714398732_cover.jpg/600x600bb.jpg" alt="You Are Holy — single artwork">
+        <span class="cap"><span class="m"><b>Debut Single</b> · 2015</span></span>
+      </a>
+    </div>
+    <div class="streaming">
+      <a href="https://open.spotify.com/artist/51GgoENlsYAeLjWWsbCBAY" target="_blank" rel="noopener">Spotify</a>
+      <a href="https://music.apple.com/us/artist/jabari-johnson/678727275" target="_blank" rel="noopener">Apple Music</a>
+      <a href="https://music.amazon.com/artists/B01DCEJTCU" target="_blank" rel="noopener">Amazon Music</a>
+      <a href="https://www.youtube.com/channel/UCgghQVvmNelBIu3JhYhk1Kg" target="_blank" rel="noopener">YouTube · @TheJabariJohnson</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="band" id="booking">
+  <div class="band-bg" style="background-image:url('bg-contact.jpg');background-position:center 20%"></div>
+  <div class="inner reveal">
+    <span class="eyebrow">Booking &amp; Contact</span>
+    <h2 class="section-title" style="font-size:clamp(2.4rem,7vw,4.4rem)">Let's build<br>the moment.</h2>
+    <div style="max-width:660px">
+      <div class="crow"><span class="k">Booking</span><span class="v"><a href="mailto:jabarijohnsonmusic@gmail.com">jabarijohnsonmusic@gmail.com</a></span></div>
+      <div class="crow"><span class="k">Booking Form</span><span class="v"><a href="booking.html">Start a Request →</a></span></div>
+      <div class="crow"><span class="k">Website</span><span class="v"><a href="index.html">jabarijohnson.com</a></span></div>
+      <div class="crow"><span class="k">YouTube</span><span class="v"><a href="https://www.youtube.com/channel/UCgghQVvmNelBIu3JhYhk1Kg" target="_blank" rel="noopener">@TheJabariJohnson</a></span></div>
+      <div class="crow"><span class="k">Based In</span><span class="v">Dallas, Texas</span></div>
+      <div class="crow"><span class="k">Brand Strategist</span><span class="v"><a href="https://jasminedelana.com" target="_blank" rel="noopener">The Jasmine Delana Brand</a></span></div>
+    </div>
+    <a class="btn" href="booking.html">Open the Booking Form ▸</a>
+  </div>
+</section>
+
+<footer>
+  <div class="fb">JABARI<span>.</span>JOHNSON</div>
+  © <span id="year"></span> Jabari Johnson · Electronic Press Kit · 2026<br>
+  Singer · Songwriter · Producer · Guitarist · Artist · Brand Strategist <a href="https://jasminedelana.com" target="_blank" rel="noopener" style="color:var(--accent)">The Jasmine Delana Brand</a>
+</footer>
+
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.14});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* Cover parallax — the photo drifts slower than the name, so his face emerges
+   from behind the lettering as you scroll. Disabled for reduced-motion users. */
+const coverBg=document.querySelector('.cover .band-bg');
+if(coverBg && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  let ticking=false;
+  const update=()=>{ const y=Math.max(0, window.scrollY);
+    coverBg.style.transform='translate3d(0,'+(y*0.30)+'px,0) scale(1.6)';
+    ticking=false; };
+  window.addEventListener('scroll',()=>{ if(!ticking){ requestAnimationFrame(update); ticking=true; } },{passive:true});
+  update();
+}
+</script>
+
+<!-- Cookie consent (Google Consent Mode v2) -->
+<style id="cookie-css">
+.cookie-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:780px;margin:0 auto;background:rgba(10,10,10,.96);border:1px solid rgba(255,255,255,.16);border-radius:6px;padding:16px 18px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;backdrop-filter:blur(8px);box-shadow:0 12px 40px rgba(0,0,0,.5);font-family:'Inter',system-ui,sans-serif}
+.cookie-banner p{color:#d8d3d9;font-size:.85rem;margin:0;flex:1;min-width:240px;line-height:1.5}
+.cookie-banner a{color:#e5231b;text-decoration:underline}
+.cookie-actions{display:flex;gap:10px}
+.ck-btn{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;font-weight:600;padding:10px 18px;border-radius:2px;cursor:pointer;border:1.5px solid transparent;transition:.2s}
+.ck-primary{background:#e5231b;color:#fff}.ck-primary:hover{background:#ff4b2b}
+.ck-ghost{background:transparent;color:#f5f5f5;border-color:rgba(255,255,255,.3)}.ck-ghost:hover{border-color:#fff}
+@media(max-width:560px){.cookie-banner{flex-direction:column;align-items:flex-start}.cookie-actions{width:100%}.ck-btn{flex:1}}
+</style>
+<div id="cookie-banner" class="cookie-banner" hidden>
+  <p>We use cookies to measure site traffic with Google Analytics and improve your experience. See our <a href="/privacy.html">Privacy &amp; Cookies</a>.</p>
+  <div class="cookie-actions">
+    <button id="cookie-decline" class="ck-btn ck-ghost" type="button">Decline</button>
+    <button id="cookie-accept" class="ck-btn ck-primary" type="button">Accept</button>
+  </div>
+</div>
+<script>
+(function(){
+  var KEY='jj_consent';
+  function grantAll(){ if(window.gtag){ gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}); } }
+  var saved=null; try{ saved=localStorage.getItem(KEY); }catch(e){}
+  if(saved==='granted'){ grantAll(); }
+  function hide(){ var b=document.getElementById('cookie-banner'); if(b) b.hidden=true; }
+  function show(){ var b=document.getElementById('cookie-banner'); if(b) b.hidden=false; }
+  if(saved!=='granted' && saved!=='denied'){ show(); }
+  var a=document.getElementById('cookie-accept'), d=document.getElementById('cookie-decline');
+  if(a) a.addEventListener('click',function(){ try{localStorage.setItem(KEY,'granted');}catch(e){} grantAll(); hide(); });
+  if(d) d.addEventListener('click',function(){ try{localStorage.setItem(KEY,'denied');}catch(e){} hide(); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GEPLRD8WF8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    // Consent Mode v2 — default to denied until the visitor chooses
+    gtag('consent', 'default', {
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'analytics_storage': 'denied',
+      'wait_for_update': 500
+    });
+    gtag('js', new Date());
+    gtag('config', 'G-GEPLRD8WF8');
+  </script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jabari Johnson — Brand Kit</title>
+<meta name="description" content="Official brand kit for Jabari Johnson: color palette, typography, logo usage, voice, and art direction." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#0a0a0a; --plum:#1E181E; --ink:#f5f5f5; --muted:#8f8790;
+  --accent:#e5231b; --accent-2:#ff4b2b; --crimson:#9c0427;
+  --plum2:#463a46; --mauve:#675d65; --blue:#13539e; --bone:#f5f5f5;
+  --line:rgba(255,255,255,.14);
+  --font-hero:'Anton',sans-serif; --font-display:'Oswald',sans-serif; --font-body:'Inter',system-ui,sans-serif;
+  --maxw:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+.eyebrow{font-family:var(--font-display);font-weight:600;letter-spacing:.3em;text-transform:uppercase;font-size:.72rem;color:var(--accent);display:inline-flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--accent)}
+.section-title{font-family:var(--font-display);font-weight:700;text-transform:uppercase;letter-spacing:-.01em;line-height:.95;font-size:clamp(2rem,5vw,3.4rem);margin:.35em 0 .15em}
+section{padding:90px 0;border-top:1px solid var(--line)}
+.lead{color:#cfcad0;max-width:62ch;margin-top:18px}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 28px;background:rgba(10,10,10,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{font-family:var(--font-display);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:1.05rem}
+.brand span{color:var(--accent)}
+.nav-actions{display:flex;gap:22px;align-items:center}
+.nav-actions a{font-family:var(--font-display);font-weight:500;text-transform:uppercase;letter-spacing:.12em;font-size:.76rem;color:var(--muted)}
+.nav-actions a:hover{color:var(--ink)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-top:0;padding:120px 0 80px;
+  background:radial-gradient(110% 90% at 80% -10%, rgba(229,35,27,.20), transparent 55%), var(--plum)}
+.hero-bg{position:absolute;inset:0;z-index:0;background:url('hero.jpeg') center 28%/cover no-repeat;opacity:.16}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(10,10,10,.5), rgba(10,10,10,.85))}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-family:var(--font-hero);text-transform:uppercase;line-height:.84;font-size:clamp(3rem,11vw,8rem);margin:.12em 0}
+.hero .sub{font-family:var(--font-display);font-weight:500;text-transform:uppercase;letter-spacing:.24em;font-size:clamp(.78rem,2vw,1rem);color:#d8d3da}
+
+/* essence */
+.essence-quote{font-family:var(--font-display);font-weight:300;font-size:clamp(1.6rem,3.4vw,2.6rem);line-height:1.18;max-width:24ch;margin-top:10px}
+.essence-quote b{color:var(--accent);font-weight:600}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.pillar{border:1px solid var(--line);border-radius:4px;padding:26px 24px;background:rgba(255,255,255,.02)}
+.pillar h3{font-family:var(--font-display);font-weight:600;text-transform:uppercase;letter-spacing:.05em;font-size:1.05rem;margin-bottom:8px}
+.pillar p{color:#bdb8be;font-size:.9rem}
+
+/* logo */
+.logo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.logo-card{border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.logo-stage{display:flex;align-items:center;justify-content:center;min-height:180px;padding:30px}
+.logo-stage.dark{background:var(--bg)}
+.logo-stage.plum{background:var(--plum)}
+.logo-stage.light{background:var(--bone)}
+.wordmark{font-family:var(--font-display);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:1.5rem}
+.wordmark .dot{color:var(--accent)}
+.wordmark.on-light{color:var(--plum)}
+.monogram{font-family:var(--font-hero);font-size:3.4rem;text-transform:uppercase}
+.monogram .dot{color:var(--accent)}
+.monogram.on-light{color:var(--plum)}
+.logo-cap{padding:14px 18px;border-top:1px solid var(--line);font-family:var(--font-display);text-transform:uppercase;letter-spacing:.12em;font-size:.68rem;color:var(--muted)}
+
+/* colors */
+.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.swatch{border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.chip{height:120px}
+.swatch .meta{padding:14px 16px}
+.swatch .nm{font-family:var(--font-display);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:.92rem}
+.swatch .hex{font-family:var(--font-display);letter-spacing:.08em;font-size:.78rem;color:var(--muted);margin-top:3px}
+.swatch .use{font-size:.78rem;color:#bdb8be;margin-top:8px}
+.subhead{font-family:var(--font-display);font-weight:600;text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;color:var(--accent);margin:46px 0 4px}
+
+/* type */
+.type-row{border:1px solid var(--line);border-radius:6px;padding:30px;margin-top:18px}
+.type-row .label{font-family:var(--font-display);text-transform:uppercase;letter-spacing:.14em;font-size:.66rem;color:var(--accent)}
+.type-row .meta{color:var(--muted);font-size:.82rem;margin-top:4px}
+.spec-anton{font-family:var(--font-hero);text-transform:uppercase;font-size:clamp(2.6rem,8vw,5rem);line-height:.9;margin-top:16px}
+.spec-oswald{font-family:var(--font-display);font-weight:600;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(1.6rem,4vw,2.4rem);margin-top:14px}
+.spec-inter{font-family:var(--font-body);font-size:1.05rem;margin-top:14px;max-width:60ch;color:#dad6db}
+.glyphs{font-family:var(--font-display);letter-spacing:.06em;color:var(--muted);margin-top:14px;font-size:.9rem}
+
+/* voice */
+.voice-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.vcard{border:1px solid var(--line);border-radius:6px;padding:26px}
+.vcard h3{font-family:var(--font-display);text-transform:uppercase;letter-spacing:.04em;font-weight:600;margin-bottom:10px}
+.vcard ul{list-style:none}
+.vcard li{padding:7px 0;color:#cfcad0;font-size:.92rem;display:flex;gap:10px}
+.vcard li::before{content:"→";color:var(--accent)}
+.vcard.no li::before{content:"✕";color:var(--mauve)}
+
+/* photography */
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.photos .ph{aspect-ratio:3/4;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.photos .ph img{width:100%;height:100%;object-fit:cover}
+.art-notes{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
+
+/* dos */
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.rule{border:1px solid var(--line);border-radius:6px;padding:26px}
+.rule h3{font-family:var(--font-display);text-transform:uppercase;letter-spacing:.06em;font-weight:600;margin-bottom:12px}
+.rule.do h3{color:#7ddf9a}.rule.dont h3{color:var(--accent)}
+.rule li{list-style:none;padding:6px 0;color:#cfcad0;font-size:.92rem}
+
+footer{background:#050505;padding:50px 0;color:var(--muted);font-size:.8rem;text-align:center}
+footer .fb{font-family:var(--font-hero);font-size:2rem;color:var(--ink);text-transform:uppercase;line-height:.9;margin-bottom:14px}
+footer .fb span{color:var(--accent)}
+
+@media(max-width:860px){
+  .pillars,.logo-grid,.photos{grid-template-columns:1fr 1fr}
+  .swatches{grid-template-columns:1fr 1fr}
+  .voice-grid,.rules,.art-notes{grid-template-columns:1fr}
+}
+@media(max-width:520px){.pillars,.logo-grid,.photos,.swatches{grid-template-columns:1fr}}
+</style>
+  <link rel="canonical" href="https://jabarijohnson.com/brand-kit.html" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Jabari Johnson" />
+  <meta property="og:title" content="Jabari Johnson — Brand Kit" />
+  <meta property="og:description" content="Official brand kit for Jabari Johnson: color palette, typography, logo usage, voice, and art direction." />
+  <meta property="og:url" content="https://jabarijohnson.com/brand-kit.html" />
+  <meta property="og:image" content="https://jabarijohnson.com/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jabari Johnson — Brand Kit" />
+  <meta name="twitter:description" content="Official brand kit for Jabari Johnson: color palette, typography, logo usage, voice, and art direction." />
+  <meta name="twitter:image" content="https://jabarijohnson.com/og-image.jpg" />
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="index.html">JABARI<span>.</span>JOHNSON</a>
+  <div class="nav-actions">
+    <a href="index.html">← Site</a>
+    <a href="epk.html">EPK</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <span class="eyebrow">Brand Kit · 2026</span>
+    <h1>The<br>Brand</h1>
+    <p class="sub">Colors · Type · Logo · Voice · Art Direction</p>
+  </div>
+</section>
+
+<!-- ESSENCE -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Brand Essence</span>
+    <p class="essence-quote">Bold, reverent, and unmistakably his. <b>Worship with weight</b> — built to be felt, not just heard.</p>
+    <p class="lead">The Jabari Johnson brand is high-contrast and stage-lit: deep plum-black, a single decisive red, and condensed type that hits like a headline. It carries the energy of a live room and the conviction of the message. Everything should feel intentional, premium, and grounded in faith — never loud for the sake of loud.</p>
+    <div class="pillars">
+      <div class="pillar"><h3>Conviction</h3><p>Faith-rooted and honest. The brand never performs belief — it lives it.</p></div>
+      <div class="pillar"><h3>Presence</h3><p>Cinematic, stage-lit, high-contrast. It commands the room quietly.</p></div>
+      <div class="pillar"><h3>Craft</h3><p>Grammy-level musicianship. Every detail is considered and clean.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- LOGO -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Logo &amp; Wordmark</span>
+    <h2 class="section-title">The mark.</h2>
+    <p class="lead">The primary wordmark is set in Oswald, uppercase, with a signature red period between names. Keep generous clear space around it, never stretch or recolor the lettering, and let the red dot stay red. For tight spaces, use the "JJ" monogram.</p>
+    <div class="logo-grid">
+      <div class="logo-card">
+        <div class="logo-stage dark"><span class="wordmark">JABARI<span class="dot">.</span>JOHNSON</span></div>
+        <div class="logo-cap">Primary · on Stage Black</div>
+      </div>
+      <div class="logo-card">
+        <div class="logo-stage plum"><span class="wordmark">JABARI<span class="dot">.</span>JOHNSON</span></div>
+        <div class="logo-cap">Primary · on Plum Black</div>
+      </div>
+      <div class="logo-card">
+        <div class="logo-stage light"><span class="wordmark on-light">JABARI<span class="dot">.</span>JOHNSON</span></div>
+        <div class="logo-cap">Reversed · on Bone</div>
+      </div>
+      <div class="logo-card">
+        <div class="logo-stage dark"><span class="monogram">JJ<span class="dot">.</span></span></div>
+        <div class="logo-cap">Monogram · on Dark</div>
+      </div>
+      <div class="logo-card">
+        <div class="logo-stage light"><span class="monogram on-light">JJ<span class="dot">.</span></span></div>
+        <div class="logo-cap">Monogram · on Bone</div>
+      </div>
+      <div class="logo-card">
+        <div class="logo-stage plum"><span class="wordmark" style="font-size:1rem;letter-spacing:.2em">ARTIST · GUITARIST · SONGWRITER</span></div>
+        <div class="logo-cap">Lockup · Descriptor line</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COLORS -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Color Palette</span>
+    <h2 class="section-title">Drawn from<br>the stage light.</h2>
+    <p class="lead">The palette is pulled directly from Jabari's hero image — the plum-black of a darkened room, the warmth of a spotlight, and the red and blue of stage wash. Black and white carry the system; red is the one decisive accent. Everything else is supporting.</p>
+
+    <div class="subhead">Core</div>
+    <div class="swatches">
+      <div class="swatch"><div class="chip" style="background:#0A0A0A"></div><div class="meta"><div class="nm">Stage Black</div><div class="hex">#0A0A0A</div><div class="use">Primary background.</div></div></div>
+      <div class="swatch"><div class="chip" style="background:#1E181E"></div><div class="meta"><div class="nm">Plum Black</div><div class="hex">#1E181E</div><div class="use">Rich alternate sections.</div></div></div>
+      <div class="swatch"><div class="chip" style="background:#F5F5F5"></div><div class="meta"><div class="nm">Bone</div><div class="hex">#F5F5F5</div><div class="use">Primary text on dark; light backgrounds.</div></div></div>
+      <div class="swatch"><div class="chip" style="background:#E5231B"></div><div class="meta"><div class="nm">Signature Red</div><div class="hex">#E5231B</div><div class="use">Accent, CTAs, the dot.</div></div></div>
+    </div>
+
+    <div class="subhead">Accent &amp; Support</div>
+    <div class="swatches">
+      <div class="swatch"><div class="chip" style="background:#FF4B2B"></div><div class="meta"><div class="nm">Flame</div><div class="hex">#FF4B2B</div><div class="use">Hover / gradient pair with red.</div></div></div>
+      <div class="swatch"><div class="chip" style="background:#9C0427"></div><div class="meta"><div class="nm">Deep Crimson</div><div class="hex">#9C0427</div><div class="use">Depth, shadows in gradients.</div></div></div>
+      <div class="swatch"><div class="chip" style="background:#463A46"></div><div class="meta"><div class="nm">Stage Plum</div><div class="hex">#463A46</div><div class="use">Dividers, muted surfaces.</div></div></div>
+      <div class="swatch"><div class="chip" style="background:#675D65"></div><div class="meta"><div class="nm">Smoke Mauve</div><div class="hex">#675D65</div><div class="use">Secondary text, captions.</div></div></div>
+    </div>
+
+    <div class="subhead">Cool Accent · use sparingly</div>
+    <div class="swatches">
+      <div class="swatch"><div class="chip" style="background:#13539E"></div><div class="meta"><div class="nm">Spotlight Blue</div><div class="hex">#13539E</div><div class="use">Rare cool contrast — stage-wash moments only.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TYPOGRAPHY -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Typography</span>
+    <h2 class="section-title">Three voices.<br>One system.</h2>
+    <p class="lead">Condensed and confident. Anton carries the big moments, Oswald structures everything in between, and Inter keeps the reading clean. All three are free on Google Fonts.</p>
+
+    <div class="type-row">
+      <div class="label">Display · Anton</div>
+      <div class="meta">Hero headlines, the wordmark moments, posters. UPPERCASE only. Tight leading.</div>
+      <div class="spec-anton">Whole Heart. Every Note.</div>
+    </div>
+    <div class="type-row">
+      <div class="label">Headline &amp; Label · Oswald</div>
+      <div class="meta">Section titles, nav, buttons, eyebrows, the wordmark. Weights 300–700. Wide tracking for labels.</div>
+      <div class="spec-oswald">Artist · Guitarist · Songwriter · Producer</div>
+      <div class="glyphs">ABCDEFGHIJKLMNOPQRSTUVWXYZ · 0123456789</div>
+    </div>
+    <div class="type-row">
+      <div class="label">Body · Inter</div>
+      <div class="meta">Paragraphs, bios, captions, forms. Weights 300–600. Comfortable, neutral, modern.</div>
+      <p class="spec-inter">Jabari Johnson is a national recording artist, guitarist, songwriter, and producer who puts his whole heart into every lyric and note — soulful, honest, and built to move people toward something greater than themselves.</p>
+    </div>
+  </div>
+</section>
+
+<!-- VOICE -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Voice &amp; Tone</span>
+    <h2 class="section-title">How it sounds.</h2>
+    <p class="lead">Confident but never boastful. Faith-integrated, not faith-imposed. Story before stats. The copy should feel like the music — sincere, weighty, and clean.</p>
+    <div class="voice-grid">
+      <div class="vcard"><h3>Do</h3><ul>
+        <li>Lead with conviction and craft — let the accolades speak plainly.</li>
+        <li>Keep faith natural and woven in, never preachy.</li>
+        <li>Write short, declarative lines. Let them land.</li>
+        <li>Be specific: name the song, the stage, the moment.</li>
+      </ul></div>
+      <div class="vcard no"><h3>Don't</h3><ul>
+        <li>Over-spiritualize or lecture.</li>
+        <li>Use hype, buzzwords, or forced enthusiasm.</li>
+        <li>Bury the point in long, soft sentences.</li>
+        <li>Sound like a generic press release.</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTOGRAPHY -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Art Direction</span>
+    <h2 class="section-title">Stage-lit.<br>Always honest.</h2>
+    <p class="lead">Photography is dark, cinematic, and real — captured in the moment of worship. Deep shadows, a single light source, and rich blacks. Avoid flat, over-lit, or heavily filtered images.</p>
+    <div class="photos">
+      <div class="ph"><img src="hero.jpeg" alt="Jabari Johnson on stage" loading="lazy"></div>
+      <div class="ph"><img src="tour.jpg" alt="Jabari Johnson performing" loading="lazy"></div>
+      <div class="ph"><img src="booking.jpg" alt="Jabari Johnson live" loading="lazy"></div>
+    </div>
+    <div class="art-notes">
+      <div class="pillar"><h3 style="font-family:var(--font-display);text-transform:uppercase;font-weight:600;margin-bottom:8px">Lighting</h3><p style="color:#bdb8be;font-size:.9rem">Single-source, high-contrast, spotlight or stage wash. Let the blacks stay black.</p></div>
+      <div class="pillar"><h3 style="font-family:var(--font-display);text-transform:uppercase;font-weight:600;margin-bottom:8px">Treatment</h3><p style="color:#bdb8be;font-size:.9rem">Used full-bleed at low opacity behind type, or full-strength as portrait crops. Subtle grayscale is fine; heavy filters are not.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- RULES -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Usage</span>
+    <h2 class="section-title">Keep it tight.</h2>
+    <div class="rules">
+      <div class="rule do"><h3>Do</h3>
+        <li>— Use one red accent per view; let it mean something.</li>
+        <li>— Pair Anton headlines with Inter body for contrast.</li>
+        <li>— Maintain deep, true blacks and generous space.</li>
+        <li>— Keep the red period in the wordmark.</li>
+      </div>
+      <div class="rule dont"><h3>Don't</h3>
+        <li>— Don't introduce new colors or gradients outside the palette.</li>
+        <li>— Don't stretch, outline, or recolor the wordmark.</li>
+        <li>— Don't over-light photography or use stock-looking images.</li>
+        <li>— Don't crowd the layout — restraint is the brand.</li>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fb">JABARI<span>.</span>JOHNSON</div>
+  © <span id="year"></span> Jabari Johnson · Brand Kit · 2026<br>
+  Built &amp; maintained by The Jasmine Delana Brand
+</footer>
+
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+
+<!-- Cookie consent (Google Consent Mode v2) -->
+<style id="cookie-css">
+.cookie-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:780px;margin:0 auto;background:rgba(10,10,10,.96);border:1px solid rgba(255,255,255,.16);border-radius:6px;padding:16px 18px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;backdrop-filter:blur(8px);box-shadow:0 12px 40px rgba(0,0,0,.5);font-family:'Inter',system-ui,sans-serif}
+.cookie-banner p{color:#d8d3d9;font-size:.85rem;margin:0;flex:1;min-width:240px;line-height:1.5}
+.cookie-banner a{color:#e5231b;text-decoration:underline}
+.cookie-actions{display:flex;gap:10px}
+.ck-btn{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;font-weight:600;padding:10px 18px;border-radius:2px;cursor:pointer;border:1.5px solid transparent;transition:.2s}
+.ck-primary{background:#e5231b;color:#fff}.ck-primary:hover{background:#ff4b2b}
+.ck-ghost{background:transparent;color:#f5f5f5;border-color:rgba(255,255,255,.3)}.ck-ghost:hover{border-color:#fff}
+@media(max-width:560px){.cookie-banner{flex-direction:column;align-items:flex-start}.cookie-actions{width:100%}.ck-btn{flex:1}}
+</style>
+<div id="cookie-banner" class="cookie-banner" hidden>
+  <p>We use cookies to measure site traffic with Google Analytics and improve your experience. See our <a href="/privacy.html">Privacy &amp; Cookies</a>.</p>
+  <div class="cookie-actions">
+    <button id="cookie-decline" class="ck-btn ck-ghost" type="button">Decline</button>
+    <button id="cookie-accept" class="ck-btn ck-primary" type="button">Accept</button>
+  </div>
+</div>
+<script>
+(function(){
+  var KEY='jj_consent';
+  function grantAll(){ if(window.gtag){ gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}); } }
+  var saved=null; try{ saved=localStorage.getItem(KEY); }catch(e){}
+  if(saved==='granted'){ grantAll(); }
+  function hide(){ var b=document.getElementById('cookie-banner'); if(b) b.hidden=true; }
+  function show(){ var b=document.getElementById('cookie-banner'); if(b) b.hidden=false; }
+  if(saved!=='granted' && saved!=='denied'){ show(); }
+  var a=document.getElementById('cookie-accept'), d=document.getElementById('cookie-decline');
+  if(a) a.addEventListener('click',function(){ try{localStorage.setItem(KEY,'granted');}catch(e){} grantAll(); hide(); });
+  if(d) d.addEventListener('click',function(){ try{localStorage.setItem(KEY,'denied');}catch(e){} hide(); });
+})();
+</script>
+</body>
+</html>

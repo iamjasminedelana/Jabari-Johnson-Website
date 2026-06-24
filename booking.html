@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GEPLRD8WF8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    // Consent Mode v2 — default to denied until the visitor chooses
+    gtag('consent', 'default', {
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'analytics_storage': 'denied',
+      'wait_for_update': 500
+    });
+    gtag('js', new Date());
+    gtag('config', 'G-GEPLRD8WF8');
+  </script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Book Jabari Johnson — Booking & Travel Form</title>
+<meta name="description" content="Submit a booking request for Jabari Johnson — worship nights, concerts, conferences, festivals, and features." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#0a0a0a; --ink:#f5f5f5; --muted:#8a8a8a;
+  --accent:#e5231b; --accent-2:#ff4b2b; --line:rgba(255,255,255,.14);
+  --font-hero:'Anton',sans-serif; --font-display:'Oswald',sans-serif; --font-body:'Inter',system-ui,sans-serif;
+  --maxw:760px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{position:relative;color:var(--ink);font-family:var(--font-body);line-height:1.6;-webkit-font-smoothing:antialiased;background:var(--bg)}
+/* EDIT: low-opacity backdrop photo (booking.jpg). It scrolls with the page and is
+   centered so the subject (not just the top of the frame) is in view.
+   Raise/lower the .86/.92 overlay values to make the photo more or less visible. */
+body::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    linear-gradient(rgba(10,10,10,.86), rgba(10,10,10,.92)),
+    url('booking.jpg') center center / cover no-repeat;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;
+  padding:16px 24px;background:rgba(10,10,10,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{font-family:var(--font-display);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:1.05rem}
+.brand span{color:var(--accent)}
+.back{font-family:var(--font-display);text-transform:uppercase;letter-spacing:.12em;font-size:.76rem;color:var(--muted)}
+.back:hover{color:var(--ink)}
+
+/* hero band */
+.head{padding:70px 0 30px;
+  background:radial-gradient(80% 120% at 100% 0%, rgba(229,35,27,.20), transparent 55%);border-bottom:1px solid var(--line)}
+.eyebrow{font-family:var(--font-display);font-weight:600;letter-spacing:.3em;text-transform:uppercase;font-size:.72rem;color:var(--accent);
+  display:inline-flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--accent)}
+h1{font-family:var(--font-display);font-weight:700;text-transform:uppercase;line-height:.95;font-size:clamp(2.2rem,6vw,3.6rem);margin:.3em 0 .25em}
+.head p{color:#cfcfcf;max-width:60ch}
+.head a.email{color:var(--accent);font-weight:600}
+
+/* form */
+form{padding:44px 0 90px}
+fieldset{border:0;border-top:1px solid var(--line);padding:34px 0 4px;margin:0}
+fieldset:first-of-type{border-top:0;padding-top:8px}
+legend{font-family:var(--font-display);font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);font-size:.95rem;padding-bottom:6px}
+.field{margin-bottom:18px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+label{display:block;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.12em;font-size:.66rem;color:var(--muted);margin-bottom:7px}
+label .req{color:var(--accent)}
+.hint{display:block;color:var(--muted);font-size:.78rem;margin-top:6px;text-transform:none;letter-spacing:0;font-family:var(--font-body)}
+input,select,textarea{width:100%;background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--ink);
+  padding:13px 15px;border-radius:2px;font-family:var(--font-body);font-size:.95rem}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent)}
+input[readonly]{opacity:.7}
+.radios{display:flex;gap:24px;padding-top:4px}
+.radios label{display:flex;align-items:center;gap:8px;text-transform:none;letter-spacing:0;font-family:var(--font-body);font-size:.95rem;color:var(--ink);margin:0}
+.radios input{width:auto}
+button{font-family:var(--font-display);font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:.86rem;
+  background:var(--accent);color:#fff;border:0;padding:16px 34px;border-radius:2px;cursor:pointer;margin-top:14px;transition:.2s}
+button:hover{background:var(--accent-2);transform:translateY(-2px)}
+.note{color:var(--muted);font-size:.82rem;margin-top:16px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.78rem;text-align:center}
+@media(max-width:620px){.grid2,.grid3{grid-template-columns:1fr}}
+</style>
+  <link rel="canonical" href="https://jabarijohnson.com/booking.html" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Jabari Johnson" />
+  <meta property="og:title" content="Book Jabari Johnson — Booking & Travel Form" />
+  <meta property="og:description" content="Submit a booking request for Jabari Johnson — worship nights, concerts, conferences, festivals, and features." />
+  <meta property="og:url" content="https://jabarijohnson.com/booking.html" />
+  <meta property="og:image" content="https://jabarijohnson.com/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Book Jabari Johnson — Booking & Travel Form" />
+  <meta name="twitter:description" content="Submit a booking request for Jabari Johnson — worship nights, concerts, conferences, festivals, and features." />
+  <meta name="twitter:image" content="https://jabarijohnson.com/og-image.jpg" />
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="index.html">JABARI<span>.</span>JOHNSON</a>
+  <a class="back" href="index.html">← Back to site</a>
+</header>
+
+<section class="head">
+  <div class="wrap">
+    <span class="eyebrow">Booking &amp; Travel Form</span>
+    <h1>Book Jabari Johnson</h1>
+    <p>Thank you for considering Jabari for your upcoming event. Please complete the form with as much detail as possible — this helps us properly review and consider your request. All follow-up will be conducted via email. Questions? Email <a class="email" href="mailto:jabarijohnsonmusic@gmail.com">jabarijohnsonmusic@gmail.com</a>.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     NETLIFY FORMS
+     • Submissions appear in Netlify dashboard → Forms → "booking".
+     • To email yourself each submission: Netlify → Site settings →
+       Forms → Form notifications → Add notification → Email.
+     • netlify-honeypot adds invisible spam protection (the bot-field below).
+     • On success, the visitor is sent to thank-you.html.
+     ============================================================ -->
+<form id="bookingForm" class="wrap"
+      name="booking" method="POST"
+      data-netlify="true" netlify-honeypot="bot-field"
+      action="/thank-you.html">
+
+  <!-- required by Netlify for static form detection -->
+  <input type="hidden" name="form-name" value="booking" />
+  <!-- honeypot: real people leave this blank -->
+  <p hidden><label>Don't fill this out if you're human: <input name="bot-field" /></label></p>
+
+  <div class="field" style="max-width:240px">
+    <label for="today">Today's Date</label>
+    <input id="today" name="today" type="text" readonly />
+  </div>
+
+  <fieldset>
+    <legend>Requestor's Contact Information</legend>
+    <div class="grid2">
+      <div class="field"><label>Requestor's First Name <span class="req">*</span></label><input name="first_name" required /></div>
+      <div class="field"><label>Requestor's Last Name</label><input name="last_name" /></div>
+    </div>
+    <div class="grid2">
+      <div class="field"><label>Requestor's Email <span class="req">*</span></label><input name="email" type="email" required /></div>
+      <div class="field"><label>Requestor's Phone <span class="req">*</span></label><input name="phone" type="tel" required /></div>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Booking Request Specifics</legend>
+    <div class="field">
+      <label>We are booking Jabari for: <span class="req">*</span></label>
+      <select name="booking_for" required>
+        <option value="" selected disabled>Select one…</option>
+        <option>Sunday / Church Service</option>
+        <option>Worship Night</option>
+        <option>Concert</option>
+        <option>Conference</option>
+        <option>Festival</option>
+        <option>Revival / Special Service</option>
+        <option>Feature / Collaboration</option>
+        <option>Other</option>
+      </select>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Organization Details</legend>
+    <div class="field">
+      <label>Organization, Church, or Business Name <span class="req">*</span></label>
+      <input name="org_name" required />
+      <span class="hint">Please provide the full name of your church/organization.</span>
+    </div>
+    <div class="field"><label>Organizational Leader <span class="req">*</span></label><input name="org_leader" required /></div>
+
+    <div class="field" style="margin-top:6px"><label style="color:var(--ink)">Organization / Event Address</label></div>
+    <div class="grid2">
+      <div class="field"><label>Country / Region <span class="req">*</span></label><input name="country" required /></div>
+      <div class="field"><label>Address <span class="req">*</span></label><input name="address" required /></div>
+    </div>
+    <div class="grid2">
+      <div class="field"><label>City <span class="req">*</span></label><input name="city" required /></div>
+      <div class="field"><label>Zip / Postal Code <span class="req">*</span></label><input name="zip" required /></div>
+    </div>
+
+    <div class="field">
+      <label>Organization's Website URL <span class="req">*</span></label>
+      <input name="org_url" type="url" required placeholder="https://" />
+      <span class="hint">Please provide a valid church/organization web address.</span>
+    </div>
+    <div class="field"><label>Social Media Handle(s) <span class="req">*</span></label><input name="socials" required /></div>
+    <div class="field"><label>Closest Airport to the Event Site <span class="req">*</span></label><input name="airport" required /></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Event Details</legend>
+    <div class="grid2">
+      <div class="field"><label>Date Requested (Option #1) <span class="req">*</span></label><input name="date1" type="date" required /></div>
+      <div class="field"><label>Date Requested (Option #2) <span class="req">*</span></label><input name="date2" type="date" required /></div>
+    </div>
+    <div class="grid2">
+      <div class="field"><label>Time of Event <span class="req">*</span></label><input name="time" type="time" required /></div>
+      <div class="field"><label>Event Theme <span class="req">*</span></label><input name="theme" required /></div>
+    </div>
+    <div class="grid2">
+      <div class="field">
+        <label>Expected Attendance <span class="req">*</span></label>
+        <select name="attendance" required>
+          <option value="" selected disabled>Select…</option>
+          <option>0–100</option><option>100–250</option><option>250–500</option>
+          <option>500–1,000</option><option>1,000–2,500</option><option>2,500+</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Event Dress Code <span class="req">*</span></label>
+        <select name="dress_code" required>
+          <option value="" selected disabled>Select…</option>
+          <option>Casual</option><option>Business Casual</option><option>Business / Professional</option>
+          <option>Semi-Formal</option><option>Formal / Black Tie</option><option>All White</option><option>Other</option>
+        </select>
+      </div>
+    </div>
+    <div class="field"><label>Event Synopsis <span class="req">*</span></label><textarea name="synopsis" rows="4" required></textarea></div>
+
+    <div class="field">
+      <label>Will vendor space be available for merchandise sales? <span class="req">*</span></label>
+      <div class="radios">
+        <label><input type="radio" name="vendor_space" value="Yes" required /> Yes</label>
+        <label><input type="radio" name="vendor_space" value="No" /> No</label>
+      </div>
+    </div>
+    <div class="field">
+      <label>Is on-site assistance available for managing merchandise / product sales? <span class="req">*</span></label>
+      <div class="radios">
+        <label><input type="radio" name="merch_help" value="Yes" required /> Yes</label>
+        <label><input type="radio" name="merch_help" value="No" /> No</label>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Projected Artist Budget <span class="req">*</span></label>
+      <input name="budget" required placeholder="$" />
+      <span class="hint">Please provide the estimated budget allocated for booking Jabari Johnson for this event. This helps us assess the request accurately and efficiently.</span>
+    </div>
+  </fieldset>
+
+  <button type="submit">Submit Booking Request ▸</button>
+  <p class="note">Your request goes straight to the Jabari Johnson Music team for review. Follow-up will come by email.</p>
+</form>
+
+<footer>© <span id="year"></span> Jabari Johnson · Artist · Songwriter · Guitarist</footer>
+
+<script>
+/* today's date (read-only) */
+document.getElementById('today').value=new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+document.getElementById('year').textContent=new Date().getFullYear();
+/* Form posts natively to Netlify Forms (see the <form> tag above) — no JS submit needed. */
+</script>
+
+<!-- Cookie consent (Google Consent Mode v2) -->
+<style id="cookie-css">
+.cookie-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:780px;margin:0 auto;background:rgba(10,10,10,.96);border:1px solid rgba(255,255,255,.16);border-radius:6px;padding:16px 18px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;backdrop-filter:blur(8px);box-shadow:0 12px 40px rgba(0,0,0,.5);font-family:'Inter',system-ui,sans-serif}
+.cookie-banner p{color:#d8d3d9;font-size:.85rem;margin:0;flex:1;min-width:240px;line-height:1.5}
+.cookie-banner a{color:#e5231b;text-decoration:underline}
+.cookie-actions{display:flex;gap:10px}
+.ck-btn{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;font-weight:600;padding:10px 18px;border-radius:2px;cursor:pointer;border:1.5px solid transparent;transition:.2s}
+.ck-primary{background:#e5231b;color:#fff}.ck-primary:hover{background:#ff4b2b}
+.ck-ghost{background:transparent;color:#f5f5f5;border-color:rgba(255,255,255,.3)}.ck-ghost:hover{border-color:#fff}
+@media(max-width:560px){.cookie-banner{flex-direction:column;align-items:flex-start}.cookie-actions{width:100%}.ck-btn{flex:1}}
+</style>
+<div id="cookie-banner" class="cookie-banner" hidden>
+  <p>We use cookies to measure site traffic with Google Analytics and improve your experience. See our <a href="/privacy.html">Privacy &amp; Cookies</a>.</p>
+  <div class="cookie-actions">
+    <button id="cookie-decline" class="ck-btn ck-ghost" type="button">Decline</button>
+    <button id="cookie-accept" class="ck-btn ck-primary" type="button">Accept</button>
+  </div>
+</div>
+<script>
+(function(){
+  var KEY='jj_consent';
+  function grantAll(){ if(window.gtag){ gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}); } }
+  var saved=null; try{ saved=localStorage.getItem(KEY); }catch(e){}
+  if(saved==='granted'){ grantAll(); }
+  function hide(){ var b=document.getElementById('cookie-banner'); if(b) b.hidden=true; }
+  function show(){ var b=document.getElementById('cookie-banner'); if(b) b.hidden=false; }
+  if(saved!=='granted' && saved!=='denied'){ show(); }
+  var a=document.getElementById('cookie-accept'), d=document.getElementById('cookie-decline');
+  if(a) a.addEventListener('click',function(){ try{localStorage.setItem(KEY,'granted');}catch(e){} grantAll(); hide(); });
+  if(d) d.addEventListener('click',function(){ try{localStorage.setItem(KEY,'denied');}catch(e){} hide(); });
+})();
+</script>
+</body>
+</html>
